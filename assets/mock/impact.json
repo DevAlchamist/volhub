@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "totalHours": 34,
+    "eventCount": 12,
+    "applicationCount": 5,
+    "categories": ["Environment", "Education", "Health"]
+  },
+  "monthlyHours": [
+    {"month": "Sep", "hours": 3},
+    {"month": "Oct", "hours": 5},
+    {"month": "Nov", "hours": 6},
+    {"month": "Dec", "hours": 8},
+    {"month": "Jan", "hours": 10},
+    {"month": "Feb", "hours": 2}
+  ],
+  "badges": [
+    {"id": "b1", "title": "Eco Warrior", "subtitle": "5 events", "icon": "eco", "color": "black"},
+    {"id": "b2", "title": "Top Volunteer", "subtitle": "34 hrs", "icon": "star", "color": "amber"},
+    {"id": "b3", "title": "Community Hero", "subtitle": "12 events", "icon": "ribbon", "color": "blue"}
+  ],
+  "volunteerLog": [
+    {"id": "log-1", "title": "Green City Cleanup Drive", "dateLabel": "Sat, 15 Feb 2025", "hours": 6, "icon": "eco"},
+    {"id": "log-2", "title": "Digital Literacy Workshop", "dateLabel": "Mon, 3 Feb 2025", "hours": 4, "icon": "education"},
+    {"id": "log-3", "title": "Blood Donation Camp", "dateLabel": "Sat, 25 Jan 2025", "hours": 3, "icon": "health"}
+  ]
+}

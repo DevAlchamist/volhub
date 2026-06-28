@@ -1,0 +1,55 @@
+{
+  "filters": ["All", "Applications", "Events", "Messages"],
+  "sections": [
+    {
+      "label": "Today",
+      "items": [
+        {
+          "id": "notif-1",
+          "type": "application",
+          "title": "Application Approved!",
+          "body": "Your application for Area Coordinator at Green City Cleanup Drive has been approved.",
+          "timestamp": "2h ago",
+          "isRead": false
+        },
+        {
+          "id": "notif-2",
+          "type": "message",
+          "title": "New message from EcoAction Mumbai",
+          "body": "Hey Arjun, just wanted to confirm your slot for...",
+          "timestamp": "4h ago",
+          "isRead": false
+        },
+        {
+          "id": "notif-3",
+          "type": "event",
+          "title": "Event starts tomorrow",
+          "body": "Green City Cleanup Drive is scheduled for tomorrow at 8:00 AM.",
+          "timestamp": "6h ago",
+          "isRead": true
+        }
+      ]
+    },
+    {
+      "label": "Yesterday",
+      "items": [
+        {
+          "id": "notif-4",
+          "type": "saved",
+          "title": "Event saved successfully",
+          "body": "Coastal Mangrove Restoration has been added to your saved list.",
+          "timestamp": "Yesterday",
+          "isRead": true
+        },
+        {
+          "id": "notif-5",
+          "type": "proximity",
+          "title": "New event near you",
+          "body": "Tech for Good Hackathon is happening 2.3 km away this Saturday.",
+          "timestamp": "Yesterday",
+          "isRead": true
+        }
+      ]
+    }
+  ]
+}

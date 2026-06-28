@@ -1,0 +1,18 @@
+{
+  "title": "Green City Cleanup Drive",
+  "category": "Environment",
+  "eventType": "volunteer",
+  "startDate": "15 Feb 2025",
+  "startTime": "08:00 AM",
+  "endDate": "15 Feb 2025",
+  "endTime": "12:00 PM",
+  "location": "Marine Drive, Mumbai",
+  "description": "Join us for a community-driven cleanup along the coastline.",
+  "roles": [
+    {"title": "Cleanup Crew", "description": "Collect and sort waste", "slots": 20, "skills": ["Teamwork"]},
+    {"title": "Logistics Support", "description": "Manage supplies and coordination", "slots": 8, "skills": ["Organization"]}
+  ],
+  "requirements": [],
+  "tags": ["Outdoor", "Physical"],
+  "visibility": "public"
+}

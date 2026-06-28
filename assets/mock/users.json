@@ -1,0 +1,24 @@
+{
+  "currentUser": {
+    "id": "user-1",
+    "name": "Arjun Mehta",
+    "email": "arjun@email.com",
+    "role": "volunteer",
+    "location": "Mumbai",
+    "bio": "Passionate about coastal cleanups and community-driven change. Always ready to lend a hand.",
+    "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200",
+    "interests": ["Environment", "Health"],
+    "stats": {
+      "eventsAttended": 12,
+      "hoursVolunteered": 34,
+      "applicationsCount": 5
+    }
+  },
+  "organizer": {
+    "id": "org-1",
+    "name": "EcoAction",
+    "displayName": "EcoAction Mumbai",
+    "role": "organizer",
+    "avatarUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=200"
+  }
+}

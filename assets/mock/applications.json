@@ -1,0 +1,44 @@
+{
+  "applications": [
+    {
+      "id": "app-1",
+      "eventId": "evt-1",
+      "eventTitle": "Green City Cleanup Drive",
+      "imageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400",
+      "status": "pending",
+      "location": "Juhu Beach",
+      "dateLabel": "Sat, 15 Feb",
+      "role": "Area Coordinator",
+      "appliedDate": "12 Jan 2025",
+      "hasPass": false,
+      "hasFeedback": false
+    },
+    {
+      "id": "app-2",
+      "eventId": "evt-3",
+      "eventTitle": "Digital Literacy Workshop",
+      "imageUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400",
+      "status": "approved",
+      "location": "Community Center",
+      "dateLabel": "Mon, 3 Feb",
+      "role": "Tutor Assistant",
+      "appliedDate": "28 Dec 2024",
+      "hasPass": true,
+      "hasFeedback": false
+    },
+    {
+      "id": "app-3",
+      "eventId": "evt-8",
+      "eventTitle": "Blood Donation Camp",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400",
+      "status": "rejected",
+      "location": "City Hospital",
+      "dateLabel": "Sat, 25 Jan",
+      "role": "Registration Helper",
+      "appliedDate": "10 Jan 2025",
+      "hasPass": false,
+      "hasFeedback": true,
+      "feedback": "Thank you for applying. Unfortunately all volunteer slots for this event are filled. We encourage you to apply for upcoming events in your area."
+    }
+  ]
+}

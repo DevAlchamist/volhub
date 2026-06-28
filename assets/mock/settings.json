@@ -1,0 +1,38 @@
+{
+  "sections": [
+    {
+      "id": "account",
+      "title": "ACCOUNT",
+      "items": [
+        {"id": "edit_profile", "title": "Edit Profile", "subtitle": "Update your name, photo, bio", "icon": "person", "type": "nav"},
+        {"id": "privacy", "title": "Privacy & Security", "subtitle": "Password, 2FA, data settings", "icon": "shield", "type": "nav"},
+        {"id": "notif_prefs", "title": "Notification Preferences", "subtitle": "Manage alerts and reminders", "icon": "notifications", "type": "nav"}
+      ]
+    },
+    {
+      "id": "preferences",
+      "title": "APP PREFERENCES",
+      "items": [
+        {"id": "language", "title": "Language", "trailing": "English", "icon": "language", "type": "nav"},
+        {"id": "location", "title": "Location", "trailing": "Mumbai, India", "icon": "location", "type": "nav"},
+        {"id": "appearance", "title": "Appearance", "subtitle": "Light mode", "icon": "dark_mode", "type": "toggle", "value": false}
+      ]
+    },
+    {
+      "id": "notifications",
+      "title": "NOTIFICATIONS",
+      "items": [
+        {"id": "chat_notif", "title": "Chat Notifications", "subtitle": "Messages from organizers", "icon": "chat", "type": "toggle", "value": true},
+        {"id": "event_reminder", "title": "Event Reminders", "subtitle": "Alerts before events start", "icon": "calendar", "type": "toggle", "value": true}
+      ]
+    },
+    {
+      "id": "support",
+      "title": "SUPPORT",
+      "items": [
+        {"id": "help", "title": "Help & FAQ", "subtitle": "Browse common questions", "icon": "help", "type": "nav"},
+        {"id": "terms", "title": "Terms & Privacy Policy", "subtitle": "Legal information", "icon": "description", "type": "nav"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "threads": [
+    {
+      "id": "msg-1",
+      "senderName": "EcoAction Mumbai",
+      "preview": "Hey Arjun, just wanted to confirm your slot for...",
+      "timestamp": "4h ago",
+      "unread": true,
+      "avatarUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=100"
+    },
+    {
+      "id": "msg-2",
+      "senderName": "Learn Together",
+      "preview": "Thanks for volunteering at the workshop!",
+      "timestamp": "Yesterday",
+      "unread": false,
+      "avatarUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=100"
+    },
+    {
+      "id": "msg-3",
+      "senderName": "VolunteerHub Team",
+      "preview": "Welcome to VolunteerHub! Here are some tips...",
+      "timestamp": "2 days ago",
+      "unread": false,
+      "avatarUrl": null
+    }
+  ]
+}

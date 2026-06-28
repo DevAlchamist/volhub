@@ -1,0 +1,31 @@
+{
+  "roles": [
+    {
+      "id": "organizer",
+      "title": "Organizer",
+      "description": "Create and manage events",
+      "icon": "campaign"
+    },
+    {
+      "id": "volunteer",
+      "title": "Volunteer",
+      "description": "Find and join volunteer roles",
+      "icon": "volunteer_activism"
+    },
+    {
+      "id": "attendee",
+      "title": "Attendee",
+      "description": "Discover and attend events",
+      "icon": "confirmation_number"
+    }
+  ],
+  "interests": ["Environment", "Education", "Health", "Tech"],
+  "step2": {
+    "title": "What matters to you?",
+    "subtitle": "Pick topics you care about — we'll personalize your feed."
+  },
+  "profileStep": {
+    "title": "Set Up Your Profile",
+    "subtitle": "Help others know who you are."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "dashboard": {
+    "greeting": "Good morning, EcoAction",
+    "pendingApplicationsText": "You have 3 pending applications",
+    "stats": {
+      "activeEvents": 4,
+      "totalVolunteers": 128,
+      "pendingApps": 3,
+      "attendees": 312
+    }
+  },
+  "myEvents": [
+    {
+      "id": "evt-1",
+      "title": "Green City Cleanup Drive",
+      "status": "active",
+      "dateLabel": "Sat, 15 Feb",
+      "location": "Juhu Beach, Mumbai",
+      "imageUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400",
+      "volunteerCount": 42,
+      "attendeeCount": 248,
+      "applicationCount": 3,
+      "hasPendingApps": true
+    },
+    {
+      "id": "evt-draft-1",
+      "title": "Urban Garden Workshop",
+      "status": "draft",
+      "dateLabel": "TBD",
+      "location": "Mumbai",
+      "imageUrl": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400",
+      "volunteerCount": 0,
+      "attendeeCount": 0,
+      "applicationCount": 0,
+      "hasPendingApps": false
+    }
+  ]
+}

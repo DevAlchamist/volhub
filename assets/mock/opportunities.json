@@ -1,0 +1,25 @@
+{
+  "opportunities": [
+    {
+      "id": "opp-1",
+      "title": "Food Bank Helper",
+      "description": "Sort & pack meals for local families",
+      "slotsLabel": "8 slots",
+      "eventId": "evt-1"
+    },
+    {
+      "id": "opp-2",
+      "title": "Tutoring Assistant",
+      "description": "Help students with homework after school",
+      "slotsLabel": "5 slots",
+      "eventId": "evt-3"
+    },
+    {
+      "id": "opp-3",
+      "title": "Park Cleanup Crew",
+      "description": "Weekly maintenance at Riverside Park",
+      "slotsLabel": "12 slots",
+      "eventId": "evt-2"
+    }
+  ]
+}

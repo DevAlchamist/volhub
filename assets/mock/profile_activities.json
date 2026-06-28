@@ -1,0 +1,25 @@
+{
+  "activities": [
+    {
+      "id": "act-1",
+      "title": "Green City Cleanup Drive",
+      "dateLabel": "Sat, 15 Feb 2025",
+      "status": "attended",
+      "icon": "eco"
+    },
+    {
+      "id": "act-2",
+      "title": "Digital Literacy Workshop",
+      "dateLabel": "Mon, 3 Feb 2025",
+      "status": "attended",
+      "icon": "education"
+    },
+    {
+      "id": "act-3",
+      "title": "Blood Donation Camp Application",
+      "dateLabel": "Sat, 25 Jan 2025",
+      "status": "pending",
+      "icon": "application"
+    }
+  ]
+}

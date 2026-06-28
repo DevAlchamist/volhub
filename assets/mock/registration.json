@@ -1,0 +1,22 @@
+{
+  "ticketTypes": [
+    {
+      "id": "free-attendee",
+      "title": "Free Attendee",
+      "description": "General entry, no commitment required",
+      "priceLabel": "FREE",
+      "isFree": true
+    },
+    {
+      "id": "volunteer-attendee",
+      "title": "Volunteer + Attendee",
+      "description": "Attend and contribute as a volunteer",
+      "priceLabel": "FREE",
+      "isFree": true
+    }
+  ],
+  "defaultAttendee": {
+    "fullName": "Arjun Mehta",
+    "email": "arjun@email.com"
+  }
+}

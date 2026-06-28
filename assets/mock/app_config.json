@@ -1,0 +1,23 @@
+{
+  "appName": "VolunteerHub",
+  "tagline": "Connect. Volunteer. Make an Impact.",
+  "welcome": {
+    "heroTitle": "Join 12k+ changemakers",
+    "heroSubtitle": "Discover events & give back to your community",
+    "getStartedLabel": "Get Started",
+    "loginLabel": "Log In",
+    "guestLabel": "Continue as Guest"
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Discover events, volunteer, and connect with your community."
+  },
+  "signUp": {
+    "title": "Create your account",
+    "subtitle": "Join VolunteerHub and start making an impact today."
+  },
+  "forgotPassword": {
+    "title": "Reset your password",
+    "subtitle": "Enter your email and we'll send you a reset link."
+  }
+}
